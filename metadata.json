@@ -1,0 +1,6 @@
+{
+  "name": "StudyDesk — College Study Planner",
+  "description": "A responsive college study planner dashboard with full task CRUD, priority tracking, status filters, summary metrics, and localStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
